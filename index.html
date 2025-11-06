@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bussiness Bayc-Shamato</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+    }
+
+    body {
+        color: #fff;
+        margin-top: 0;
+        font-family: "Raleway", sans-serif;
+        /* font-optical-sizing: auto; */
+        /* font-weight: <weight>; */
+        font-style: normal;
+        background-color: black;
+        margin-bottom: 0;
+        margin-left: 5%;
+        margin-right: 5%;
+    }
+
+    header {
+        background-color: rgb(0, 0, 0);
+        height: auto;
+        display: flex;
+        justify-content: space-between;
+        /* padding: 15px 60px; */
+        align-items: center;
+        flex-wrap: wrap;
+        /* padding-top: 1px; */
+        padding-bottom: 1px;
+    }
+
+    header img {
+        width: 75%;
+        height: 87px;
+    }
+
+    nav ul {
+        display: flex;
+        column-gap: 2.0em;
+        justify-content: space-around;
+        margin-right: 2.3em;
+        flex-wrap: wrap;
+        list-style: none;
+
+    }
+
+    nav a {
+        text-decoration: none;
+        color: aliceblue;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        word-spacing: 2px;
+
+    }
+   
+    .one img {
+        width: 100%;
+        height: auto;
+    }
+
+    nav a:hover {
+        color: yellowgreen;
+    }
+    #fa:hover {
+    background-color: #c58700;
+    color: black;
+    /* transform: scale(1.05); */
+    /* transition: all 0.3s ease; */
+}
+
+
+    .do {
+        padding-top: 40px;
+        display: flex;
+        justify-content: space-between;
+        /* gap: 10% 10%; */
+        margin-left: 1.0%;
+        align-items: center;
+        /* flex-wrap: wrap; */
+        flex-direction: row;
+    }
+
+    .two {
+        /* padding-top: 20px; */
+        font-family: "Open Sans", sans-serif;
+        color: azure;
+        font-size: 40px;
+        /* font-optical-sizing: auto;
+  font-weight: <weight>; */
+        /* font-style: normal; */
+
+    }
+
+    .two h1 {
+        /* margin-top: 30px;  */
+        font-family: "Open Sans", sans-serif;
+        color: azure;
+        font-size: 40px;
+
+    }
+
+    .fpp {
+        padding-top: 20px;
+        color: aliceblue;
+        word-spacing: 2px;
+        letter-spacing: 0.80px;
+        line-height: 2;
+        font-weight: 500;
+        font-size: 18px;
+        display: inline-block;
+        min-width: 100px;
+        max-width: 900px;
+    }
+
+    .c1 {
+        /* gap: 10px 50px; */
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+/* 
+    .c2{
+        padding-bottom: 20px;
+    } */
+
+    .c2,
+    .c3 {
+        .First {
+    display: flex;
+    margin-top: 30px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+#dark {
+    color: white;
+    font-size: 30px;
+    font-weight: 900;
+    font-family: sans-serif;
+}
+
+#dark+p {
+    color: white;
+    font-size: 16px;
+    font-family: "Montserrate";
+    padding-right: 150px;
+    text-align: justify;
+    font-weight: 100;
+}
+
+.second {
+    display: flex;
+    width: 100%;
+    flex-grow: 1;
+}
+
+#third {
+    color: #bfc500;
+    font-size: 25.6px;
+    font-family: "Montserrate";
+    margin-left: 30px;
+}
+
+#third+p {
+    color: white;
+    margin-left: 30px;
+    font-size: 16.8px;
+    font-family: "Montserrate";
+}
+
+.forth {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+#mid {
+    color: white;
+    font-family: "Montserrate";
+}
+
+#mid+p {
+    color: white;
+    font-family: "Montserrate";
+    font-size: 12px;
+    font-weight: 80;
+}
+
+.fifth {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #bfc500;
+    height: 70px;
+    padding: 1.3rem !important;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+#by {
+    flex-basis: 200px;
+    color: black;
+    font-weight: 900;
+    font-family: sans-serif;
+    font-size: 23px;
+}
+
+#gr {
+    flex-basis: 350px;
+    color: black;
+}
+
+#bu {
+    flex-basis: 200px;
+    color: #bfc500;
+    background-color: black;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 8px;
+    border: 0px;
+    font-size: 16px;
+    height: 75px;
+    width: 240px;
+}
+
+#bu:hover {
+    background-color: white;
+    color: black;
+}
+
+hr {
+    margin-top: 40px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.sixth {
+    display: flex;
+    margin: 30px;
+    justify-content: space-between;
+}
+
+#na {
+    flex-basis: 650px;
+    word-spacing: 3px;
+    line-height: 25px;
+}
+
+.sixth>img {
+    width: 340px;
+}
+
+#na>h1 {
+    font-weight: bolder;
+    font-size: 27.7px;
+}
+
+#na>p>a {
+    color: #bfc500;
+}
+
+.seventh {
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+}
+
+#seventh {
+    margin-right: 250px;
+    word-spacing: 3px;
+    line-height: 25px;
+}
+
+.eight {
+    display: flex;
+    justify-content: space-between;
+    margin: 60px;
+}
+
+.ek {
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+}
+
+.ek>img {
+    width: 100px;
+    justify-self: center;
+}
+
+.ek>p {
+    flex-basis: 100px;
+    font-size: .8em;
+    font-weight: 100;
+}
+
+#dusra {
+    margin-top: 40px;
+}
+
+#tisra {
+    margin-top: 40px;
+}
+
+#chotha {
+    margin-bottom: 40px;
+}
+
+#pachwa {
+    margin-top: 50px;
+}
+
+.ninth {
+    display: flex;
+    margin: 30px;
+    justify-content: space-between;
+}
+
+#ttt {
+    flex-basis: 700px;
+    word-spacing: 5px;
+}
+
+.ninth>img {
+    width: 162px;
+}
+
+.rrr {
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    word-spacing: 5px;
+}
+
+.rrr>h1+p+p {
+    width: 850px;
+}
+
+.tenth {
+    display: flex;
+}
+
+.q {
+    display: flex;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.q>h1 {
+    font-size: 16px;
+    color: #bfc500;
+    margin-right: 60px;
+}
+
+.q>p {
+    text-align: left;
+}
+
+.tenth>img {
+    height: 350px;
+    background-color: #bfc500;
+}
+    }
+
+    .c2 img,
+    .c3 img {
+        width: 90%;
+        display: flex;
+        /* flex-wrap: wrap; */
+        /* margin-right: 140px; */
+        /* row-gap: 10px 20px;
+        column-gap: 10px 20px; */
+    }
+
+    .nmc {
+        display: flex;
+        flex-wrap: wrap;
+        /* gap: 30px 30px; */
+        justify-content: center;
+        align-items: center;
+    }
+
+    .fh2 {
+        color: #BFC500;
+        font-weight: 500;
+        font-size: 28px;
+        padding-top: 50px;
+        padding-bottom: 30px;
+        margin-bottom: 0;
+        /* font-size: 18px; */
+    }
+
+    #fh3 {
+        font-size: 19px;
+        font-weight: 475;
+        letter-spacing: 0.75px;
+    }
+
+    #ps {
+        /* margin-bottom: 40px; */
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 40px;
+
+    }
+
+    #par {
+        margin-top: 30px;
+        /* margin-bottom: 200px; */
+        font-size: 16.5px;
+        font-weight: 450;
+        line-height: 1.5;
+        letter-spacing: 0.75px;
+        word-spacing: 2px;
+    }
+
+    #fsf {
+        width: 40%;
+        line-height: 1.4;
+        font-size: 11px;
+        letter-spacing: 0.75px;
+        word-spacing: 2px;
+        font-weight: 450;
+        display: flex;
+    }
+
+    h3 {
+        color: #F7F3F7;
+        margin-top: 0;
+
+    }
+
+    .three {
+        margin-left: 1.9%;
+        display: flex;
+        /* justify-content: center; */
+        flex-direction: column;
+        height: 427px;
+        padding-bottom: 1px;
+        border-bottom: 1px solid #fff;
+
+        margin-right: 1.9%;
+        /* gap: 30px; */
+        /* justify-content: space-around; */
+
+    }
+
+    #hpa {
+        display: flex;
+        margin-top: 60px;
+        background-color: #BFC500;
+
+        justify-content: space-around;
+        height: 110px;
+        align-items: center;
+        color: black;
+        /* padding-bottom: 0dvh; */
+
+    }
+
+    #para {
+        font-size: 16px;
+        padding: 20px;
+        line-height: 1.3;
+        font-weight: 450;
+        letter-spacing: 0.65px;
+    }
+
+    #fh4h {
+        font-size: 24px;
+        font-weight: 800;
+        /* padding-bottom: 30px; */
+    }
+
+    #fa {
+        display: flex;
+        align-items: center;
+        text-decoration: none;
+        background-color: black;
+        color: yellowgreen;
+        width: 190px;
+        justify-content: center;
+        /* text-align: center; */
+        height: 79px;
+        border-radius: 5px;
+        text-align-last: center;
+        font-weight: 700;
+    }
+
+    .fours {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-left: 1.9%;
+        margin-right: 1.9%;
+        padding-bottom: 1px;
+        border-bottom: 1px solid #fff;
+    }
+
+    .four {
+
+        padding-top: 40px;
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        min-height: 320px;
+        line-height: 1.54;
+        font-size: 17px;
+        letter-spacing: 0.75px;
+        padding-bottom: 40px;
+        
+    }
+
+    .four h2 {
+        font-size: 30px;
+
+    }
+
+    #trrg {
+        max-width: 340px;
+        min-width: 250px;
+        /* height: 400px; */
+        display: flex;
+        padding-bottom: 31px;
+        padding-top: 31px;
+        /* border-bottom: 1px solid yellowgreen; */
+    }
+
+    .five{
+        flex-wrap: wrap;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        height: 550px;
+        margin-left: 1.9%;
+        margin-right: 1.9%;
+        margin-bottom: 10px;
+    }
+    .five .hlll{
+        font-size: 35px;
+        font-weight: 850;
+    }
+    .five p{
+        font-size: 19px;
+        letter-spacing: 0.75;
+        line-height: 1.5;
+        width: 75%;
+    }
+    .fullll{
+        display: flex;
+        margin-top: 35px;
+        margin-left: 3.1%;
+        margin-right: 3.1%;
+        justify-content: space-between;
+        align-content: baseline;
+        /* margin-bottom: 100px; */
+        /* flex-direction: column; */
+        /* justify-content: center; */
+
+    }
+    .fullll figcaption{
+        width: 100px;
+        font-size: 9px;
+        line-height: 1.5;
+        font-weight: 500;
+        word-spacing: 2px;
+        letter-spacing: 0.75px;
+    }
+    .six {
+    border-top: 1px solid #fff;
+    margin: 20px 1.9% 1px 1.9%;
+    padding: 60px 0 20px 0;
+}
+.seven {
+    border-top: 1px solid #fff;
+    margin: 20px 1.9% 1px 1.9%;
+    padding: 50px 0 50px 0;
+}
+
+.bathroom-section, .roadmap-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.bath-left, .roadmap-left {
+    width: 70%;
+    line-height: 1.6;
+    letter-spacing: 0.75px;
+    font-size: 18px;
+    word-spacing: 2px;
+}
+
+.bath-left p{
+    margin-bottom: 30px;
+}
+
+.bath-left h2, .roadmap-left h2 {
+    font-size: 28px;
+    font-weight: 800;
+    /* margin-bottom: 20px; */
+    text-transform: uppercase;
+}
+
+.bath-right img {
+    width: 150px;
+    height: 300px;
+    margin-right: 50px;
+}
+
+.roadmap-right img {
+    width: 320px;
+    height: 360px;
+    background-color: #BFC500;
+    padding: 20px;
+    display: block;
+}
+
+.progress p {
+    margin: 8px 0;
+    font-size: 15px;
+    font-weight: 450;
+    line-height: 1.6;
+}
+
+.progress span {
+    color: #BFC500;
+    font-weight: 700;
+    margin-right: 10px;
+}
+
+.progress del {
+    color: #ccc;
+}
+.seven p{
+    padding-top: 30px;
+    padding-bottom: 1px;
+}
+
+</style>
+
+<body>
+    <header>
+        <span><img src="bayc-logo-z.jpg" alt="logo"></span>
+        <nav>
+            <ul>
+                <li><a href="">BUY AN APE</a></li>
+                <li><a href="">ROAD MAP</a></li>
+                <li><a href="">TEAM</a></li>
+                <li><a href="">GALLERY</a></li>
+                <li><a href="">PROVENANCE</a></li>
+                <li><a href="">MEMBERS</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="one">
+            <img src="bayc-mutant-hero.jpg" alt="">
+        </section>
+        <section class="two">
+            <div class="do">
+                <div class="c1">
+                    <h1>WELCOME TO THE <br> BORED APE YACHT CLUB</h1>
+                    <p class="fpp">
+                        BAYC is a collection of 10,000 Bored Ape NFTs—unique digital collectibles living on the Ethereum
+                        blockchain. Your Bored Ape doubles as your Yacht Club membership card, and grants access to
+                        members-only benefits, the first of which is access to THE BATHROOM, a collaborative graffiti
+                        board. Future areas and perks can be unlocked by the community through roadmap activation.
+                    </p>
+                </div>
+                <div class="nmc">
+                    <div class="c2">
+                        <img src="ap1.jpg" alt="">
+                        <img src="ap2.jpg" alt="">
+                    </div>
+                    <div class="c3">
+                        <img src="ap3.jpg" alt="">
+                        <img src="ap4.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="three">
+            <h2 class="fh2">FAIR DISTRIBUTION</h2>
+            <h3 id="fh3">
+                (BONDING CURVES ARE A PONZI)
+            </h3>
+            <div id="ps">
+                <p id="par">
+                    There are no bonding curves here. Buying a Bored Ape costs 0.08 ETH. There  <br>
+
+                    are no price tiers; BAYC membership costs the same for everyone.
+                </p>
+                <strong id="fsf">
+                    Note: Thirty apes are being withheld from the sale.
+                    These will be used for giveaways, puzzle rewards—and
+                    for the creators' BAYC memberships
+                </strong>
+            </div>
+            <div id="hpa">
+                <h4 id="fh4h">BUY AN APE</h4>
+                <p id="para" style="flex-basis: 350px;">The initial sale has sold out. To get your Bored Ape, check out
+                    the collection on OpenSea.</p>
+                <a href="" id="fa">BUY AN APE ON <br> OPENSEA</a>
+            </div>
+        </section>
+        <section class="fours">
+            <div class="four">
+                <h2 id="h2we">THE SPECS</h2>
+                <p class="pnt">Each Bored Ape is unique and programmatically generated from over 170 possible traits, including expression, headwear, clothing, and more. All apes are dope, but some are rarer than others.
+                </p>
+
+                <p class="pnt">
+                    The apes are stored as ERC-721 tokens on the Ethereum blockchain and hosted on IPFS. <a href="">(See Record and Proof.)</a> Purchasing an ape costs 0.08 ETH.</p>
+
+                <p class="pnt">
+                    To access members-only areas such as <a href="">THE BATHROOM </a>, Apeholders will need to be signed into their Metamask Wallet.</p>
+            </div>
+            <div class="imggg">
+                <img src="mystery-ape.gif" alt="" id="trrg">
+            </div>
+        </section>
+        <section class="five">
+            <h3 class="hlll">WELCOME TO THE CLUB</h3>
+            <p class="pll">When you buy a Bored Ape, you’re not simply buying an avatar or a provably-rare piece of art. You are gaining membership access to a club whose benefits and offerings will increase over time. Your Bored Ape can serve as your digital identity, and open digital doors for you.</p>
+            <div class="fullll">
+                <figure class="fig"><img src="icon1.jpg" alt="" width="110px">
+                <figcaption>10,000 Provably-rare Bored Ape tokens</figcaption></figure>
+                
+                <figure class="fig"><img src="icon2.jpg" alt="" width="110px" height="160px">
+                <figcaption>Fair Launch, fair distribution: All apes cost 0.08 ETH</figcaption></figure>
+                
+                <figure class="fig"><img src="icon3.jpg" alt="" width="110px" height="165px">
+                <figcaption>Ownership and commercial usage rights given to the consumer over their NFT</figcaption></figure>
+                
+                <figure class="fig"><img src="icon4.jpg" alt="" width="110px" height="165px">
+                <figcaption>The Bathroom: A member's-only graffiti board</figcaption></figure>
+                
+                <figure class="fig"><img src="icon5.jpg" alt="" width="110px" height="166px">
+                <figcaption>Gain additional benefits through roadmap activations</figcaption></figure>
+            </div>
+        </section>
+        <section class="six">
+    <div class="bathroom-section">
+        <div class="bath-left">
+            <h2>THE BATHROOM</h2>
+            <p>
+                The BAYC Bathroom will become operational once the presale period is over. It contains a canvas
+                accessible only to wallets containing at least one ape. Like any good dive bar bathroom, this is the
+                place to draw, scrawl, or write expletives.
+            </p>
+            <p>
+                Each ape-holder will be able to paint a pixel on the bathroom wall every fifteen minutes. Think of it as
+                a collaborative art experiment for the cryptosphere. A members-only canvas for the discerning minds of
+                crypto twitter.
+            </p>
+            <p>We're pretty sure it's going to be full of dicks.</p>
+        </div>
+        <div class="bath-right">
+            <img src="toilet.png" alt="toilet image">
+        </div>
+    </div>
+</section>
+
+<section class="seven">
+    <div class="roadmap-section">
+        <div class="roadmap-left">
+            <h2>ROADMAP ACTIVATIONS</h2>
+            <p>
+                We’re in this for the long haul.<br><br>
+                We’ve set up some goalposts for ourselves. Once we hit a target sell-through percentage,
+                we will begin to work on realizing the stated goal.
+            </p>
+
+            <div class="progress">
+                <p><span>10%</span> <del>We pay back our moms.</del></p>
+                <p><span>20%</span> <del>We release the Caged Apes. 5 Caged Apes (tokens held back from the sale)
+                        are airdropped to random Apeholders.</del></p>
+                <p><span>40%</span> <del>BAYC gets its own YouTube channel, BAYC Lo-Fi Radio – Beats to Ape into
+                        Shitcoins To.</del></p>
+                <p><span>60%</span> <del>Member-Exclusive BAYC Merch Store gets unlocked, featuring Limited Edition
+                        tees, hoodies, and other goodies.</del></p>
+                <p><span>80%</span> <del>The clubhouse image becomes interactive and the Mysterious Note becomes
+                        legible, beginning a treasure hunt. The first to solve the mystery will be rewarded 5 ETH and
+                        a Bored Ape.</del></p>
+                <p><span>90%</span> <del>The Bored Ape liquidity pool is initiated.</del></p>
+                <p><span>100%</span> <del>The Mutant Ape (NFT Breeding) Arcade Machine gets fixed. And we cook up new
+                        ways to ape with our friends.</del></p>
+            </div>
+        </div>
+        <div class="roadmap-right">
+            <img src="shirt.jpg" alt="shirt image">
+        </div>
+    </div>
+</section>
+
+    </main>
+</body>
+
+</html>
